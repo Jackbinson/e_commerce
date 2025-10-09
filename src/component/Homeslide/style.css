@@ -1,0 +1,11 @@
+.home-swiper {
+  width: 50vw;      /* Full viewport width */
+  height: 400px;     /* Or 100vh for full screen, or any height you want */
+}
+
+
+
+.sliderHome {
+    overflow: inherit !important;
+    
+}

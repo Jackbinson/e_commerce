@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.top_page .order:hover,
+.top_page .help:hover {
+  background: rgb(250, 92, 0);
+  transition: all 0.3s ease-in-out;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transform: scale(1.1);
+}
+.gradient {
+  display: inline-block;
+  background: linear-gradient(
+    to right,
+    #fffb00,
+    #f8d50e,
+    #dbeb06,
+    #a89005,
+    #a8b30e,
+    #ccbf05
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: animate-gradient 2.5s linear infinite;
+}
+
+
+@keyframes animate-gradient {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 100% center;
+  }
+}

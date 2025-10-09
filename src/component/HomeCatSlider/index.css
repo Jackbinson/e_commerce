@@ -1,0 +1,12 @@
+.homeCatSlider .swiper-button-prev:after,.homeCatSlider .swiper-button-next:after {
+    font-size: 16px !important;
+}
+.homeCatSlider, .swiper-button-prev {
+    left: 10px !important;
+}
+.swiper-button-prev:hover {
+    background: orange !important;
+}
+.swiper-button-next:hover {
+    background: orange !important;
+}

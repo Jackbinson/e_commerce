@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.searchBox {
+  margin: 0px;
+}
+.searchBox input::placeholder {
+  background: #f7f7f7;
+  margin: auto;
+  align-items: center;
+  color: black !important;
+}
+.searchBox input::-webkit-input-placeholder{
+    color: #373737 !important;
+}
+.searchbutton {
+  transition: 0.2s ease-in-out, transform 0.2s ease;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.searchbutton:active {
+  background-color: #ffb347; /* Orange shade on click */
+  transform: scale(0.95); /* Slight click effect */
+}

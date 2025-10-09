@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Navigation styling */
+.navigation_menu {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+/* Category button text transform */
+.categoryPanel button {
+  text-transform: capitalize !important;
+}
+
+/* Utility transition class */
+.transition-max-height {
+  transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Submenu initial state */
+.nav-submenu {
+  opacity: 0 !important;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+/* Show submenu on hover or focus */
+li.list-none.relative:hover .nav-submenu,
+li.list-none.relative:focus-within .nav-submenu {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}

@@ -1,0 +1,165 @@
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 5px;
+}
+
+header .top-strip {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.link:hover {
+  color: red;
+}
+
+.col2 {
+  margin-right: 60%;
+}
+
+nav ul button {
+  text-transform: capitalize !important;
+}
+
+nav ul button:hover {
+  background: none !important;
+}
+
+.sliderHomer {
+  overflow: inherit !important;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 100%;
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  font-size: 22px !important;
+  color: #000;
+}
+
+.homeCatSlider {
+  overflow: inherit !important;
+}
+
+.homeCatSlider .swiper-button-prev,
+.homeCatSlider .swiper-button-next {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+}
+
+.MuiTabs-indicator {
+  background-color: orange !important;
+}
+
+.MuiTab-textColorPrimary.Mui-selected {
+  color: orange !important;
+}
+
+.Link:hover {
+  transition: all 0.3s ease-in-out;
+  color: orange;
+}
+
+.productsSlider .swiper-wrapper {
+  padding: 20px;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.btn-org {
+  background: #ff5252 !important;
+  color: #fff !important;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+footer form input::placeholder {
+  font-size: 14px;
+}
+
+.css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+.css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+  color: #ff5252 !important;
+}
+
+.MuiFormControlLabel-label {
+  font-size: 13px !important;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.swiper-pagination-bullet-active {
+  background: yellow !important;
+}
+
+/* Added styles for HomeSliderV2 banner text overlay */
+.HomeSliderV2 {
+  width: 100%;
+  height: 500px;
+  position: relative;
+}
+
+.HomeSliderV2 .swiper-slide {
+  height: 500px;
+}
+
+.HomeSliderV2 .item {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.HomeSliderV2 .info {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+.HomeSliderV2 .swiper-slide-active .info {
+  right: 0px !important;
+  opacity: 1;
+}
+.HomeSliderV2 .swiper-slide-active .info h4 {
+  right: 0px !important;
+  opacity: 1;
+}
+.HomeSliderV2 .swiper-slide-active .info h3 {
+  right: 0px !important;
+  opacity: 1;
+}
+.HomeSliderV2 .swiper-slide-active .info h2 {
+  right: 0px !important;
+  opacity: 1;
+}
+.HomeSliderV2 .swiper-slide-active .info .btn_ {
+  bottom: 0px !important;
+  opacity: 1;
+}
+.HomeSliderV2 .info h4 {
+  transition-duration: 2s;
+}
+.HomeSliderV2 .info h2 {
+  transition-duration: 3s;
+}
+.HomeSliderV2 .info h3 {
+  transition-duration: 4s;
+}
+.HomeSliderV2 .btn_{
+  transition-duration: 5s;
+}
